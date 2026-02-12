@@ -1,0 +1,4919 @@
+{
+  "puff": {
+    "aliases": [
+      "puffpastri"
+    ],
+    "elo_overall": 1100,
+    "winrate_overall": 0.84,
+    "wins_overall": 64,
+    "games_overall": 76,
+    "k/d_overall": 1.7,
+    "kills_overall": 883,
+    "deaths_overall": 518,
+    "maps": {
+      "aerowalk": {
+        "elo": 1108,
+        "wins": 11,
+        "games": 12,
+        "winrate": 0.917,
+        "kills": 201,
+        "deaths": 109,
+        "k/d": 1.84,
+        "mega_total": 105,
+        "mega_average": 8.8,
+        "red_total": 108,
+        "red_average": 9.0,
+        "yellow_total": 137,
+        "yellow_average": 11.4,
+        "green_total": 255,
+        "green_average": 21.2,
+        "damage_given": 54458,
+        "damage_given_average": 4538,
+        "damage_taken": 48098,
+        "damage_taken_average": 4008,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          1,
+          323,
+          121,
+          605
+        ],
+        "machinegun_stats_avg": [
+          0.1,
+          27,
+          10,
+          50,
+          0.37
+        ],
+        "shotgun_stats": [
+          14,
+          1200,
+          462,
+          2300
+        ],
+        "shotgun_stats_avg": [
+          1.2,
+          100,
+          38,
+          192,
+          0.39
+        ],
+        "grenadeLauncher_stats": [
+          1,
+          163,
+          20,
+          849
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.1,
+          14,
+          2,
+          71,
+          0.12
+        ],
+        "rocketLauncher_stats": [
+          76,
+          1174,
+          436,
+          22462
+        ],
+        "rocketLauncher_stats_avg": [
+          6.3,
+          98,
+          36,
+          1872,
+          0.37
+        ],
+        "plasmaGun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          64,
+          482,
+          234,
+          18720
+        ],
+        "railgun_stats_avg": [
+          5.3,
+          40,
+          20,
+          1560,
+          0.49
+        ],
+        "lightningGun_stats": [
+          44,
+          5039,
+          1601,
+          9522
+        ],
+        "lightningGun_stats_avg": [
+          3.7,
+          420,
+          133,
+          794,
+          0.32
+        ]
+      },
+      "battleforged": {
+        "elo": 1081,
+        "wins": 4,
+        "games": 4,
+        "winrate": 1.0,
+        "kills": 39,
+        "deaths": 20,
+        "k/d": 1.95,
+        "mega_total": 46,
+        "mega_average": 11.5,
+        "red_total": 45,
+        "red_average": 11.2,
+        "yellow_total": 30,
+        "yellow_average": 7.5,
+        "green_total": 33,
+        "green_average": 8.2,
+        "damage_given": 12281,
+        "damage_given_average": 3070,
+        "damage_taken": 12022,
+        "damage_taken_average": 3006,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          17,
+          6,
+          30
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          4,
+          2,
+          8,
+          0.35
+        ],
+        "shotgun_stats": [
+          3,
+          180,
+          39,
+          195
+        ],
+        "shotgun_stats_avg": [
+          0.8,
+          45,
+          10,
+          49,
+          0.22
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          4,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          1,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          20,
+          276,
+          148,
+          7254
+        ],
+        "rocketLauncher_stats_avg": [
+          5.0,
+          69,
+          37,
+          1814,
+          0.54
+        ],
+        "plasmaGun_stats": [
+          2,
+          77,
+          14,
+          254
+        ],
+        "plasmaGun_stats_avg": [
+          0.5,
+          19,
+          4,
+          64,
+          0.18
+        ],
+        "railgun_stats": [
+          8,
+          58,
+          36,
+          2880
+        ],
+        "railgun_stats_avg": [
+          2.0,
+          14,
+          9,
+          720,
+          0.62
+        ],
+        "lightningGun_stats": [
+          6,
+          921,
+          280,
+          1668
+        ],
+        "lightningGun_stats_avg": [
+          1.5,
+          230,
+          70,
+          417,
+          0.3
+        ]
+      },
+      "bloodrun": {
+        "elo": 1140,
+        "wins": 10,
+        "games": 10,
+        "winrate": 1.0,
+        "kills": 96,
+        "deaths": 37,
+        "k/d": 2.59,
+        "mega_total": 92,
+        "mega_average": 9.2,
+        "red_total": 87,
+        "red_average": 8.7,
+        "yellow_total": 135,
+        "yellow_average": 13.5,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 34410,
+        "damage_given_average": 3441,
+        "damage_taken": 27479,
+        "damage_taken_average": 2748,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          155,
+          50,
+          250
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          16,
+          5,
+          25,
+          0.32
+        ],
+        "shotgun_stats": [
+          9,
+          780,
+          298,
+          1480
+        ],
+        "shotgun_stats_avg": [
+          0.9,
+          78,
+          30,
+          148,
+          0.38
+        ],
+        "grenadeLauncher_stats": [
+          1,
+          82,
+          9,
+          400
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.1,
+          8,
+          1,
+          40,
+          0.11
+        ],
+        "rocketLauncher_stats": [
+          31,
+          729,
+          279,
+          14076
+        ],
+        "rocketLauncher_stats_avg": [
+          3.1,
+          73,
+          28,
+          1408,
+          0.38
+        ],
+        "plasmaGun_stats": [
+          10,
+          1254,
+          119,
+          2264
+        ],
+        "plasmaGun_stats_avg": [
+          1.0,
+          125,
+          12,
+          226,
+          0.09
+        ],
+        "railgun_stats": [
+          35,
+          309,
+          162,
+          12880
+        ],
+        "railgun_stats_avg": [
+          3.5,
+          31,
+          16,
+          1288,
+          0.52
+        ],
+        "lightningGun_stats": [
+          10,
+          1838,
+          511,
+          3060
+        ],
+        "lightningGun_stats_avg": [
+          1.0,
+          184,
+          51,
+          306,
+          0.28
+        ]
+      },
+      "campgrounds": {
+        "elo": 1085,
+        "wins": 3,
+        "games": 5,
+        "winrate": 0.6,
+        "kills": 45,
+        "deaths": 31,
+        "k/d": 1.45,
+        "mega_total": 34,
+        "mega_average": 6.8,
+        "red_total": 39,
+        "red_average": 7.8,
+        "yellow_total": 36,
+        "yellow_average": 7.2,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 13534,
+        "damage_given_average": 2707,
+        "damage_taken": 12224,
+        "damage_taken_average": 2445,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          2,
+          186,
+          64,
+          315
+        ],
+        "machinegun_stats_avg": [
+          0.4,
+          37,
+          13,
+          63,
+          0.34
+        ],
+        "shotgun_stats": [
+          8,
+          540,
+          211,
+          1055
+        ],
+        "shotgun_stats_avg": [
+          1.6,
+          108,
+          42,
+          211,
+          0.39
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          15,
+          249,
+          108,
+          6064
+        ],
+        "rocketLauncher_stats_avg": [
+          3.0,
+          50,
+          22,
+          1213,
+          0.43
+        ],
+        "plasmaGun_stats": [
+          2,
+          293,
+          19,
+          304
+        ],
+        "plasmaGun_stats_avg": [
+          0.4,
+          59,
+          4,
+          61,
+          0.06
+        ],
+        "railgun_stats": [
+          8,
+          87,
+          42,
+          3360
+        ],
+        "railgun_stats_avg": [
+          1.6,
+          17,
+          8,
+          672,
+          0.48
+        ],
+        "lightningGun_stats": [
+          10,
+          1031,
+          408,
+          2436
+        ],
+        "lightningGun_stats_avg": [
+          2.0,
+          206,
+          82,
+          487,
+          0.4
+        ]
+      },
+      "furiousheights": {
+        "elo": 1111,
+        "wins": 7,
+        "games": 8,
+        "winrate": 0.875,
+        "kills": 81,
+        "deaths": 43,
+        "k/d": 1.88,
+        "mega_total": 70,
+        "mega_average": 8.8,
+        "red_total": 78,
+        "red_average": 9.8,
+        "yellow_total": 129,
+        "yellow_average": 16.1,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 27886,
+        "damage_given_average": 3486,
+        "damage_taken": 23898,
+        "damage_taken_average": 2987,
+        "gauntlet_stats": [
+          1,
+          0,
+          4.0,
+          200
+        ],
+        "gauntlet_stats_avg": [
+          0.1,
+          0,
+          0.5,
+          25,
+          0.0
+        ],
+        "machinegun_stats": [
+          2,
+          129,
+          21,
+          105
+        ],
+        "machinegun_stats_avg": [
+          0.2,
+          16,
+          3,
+          13,
+          0.16
+        ],
+        "shotgun_stats": [
+          7,
+          260,
+          107,
+          515
+        ],
+        "shotgun_stats_avg": [
+          0.9,
+          32,
+          13,
+          64,
+          0.41
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          9,
+          1,
+          21
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          1,
+          0,
+          3,
+          0.11
+        ],
+        "rocketLauncher_stats": [
+          23,
+          555,
+          239,
+          12431
+        ],
+        "rocketLauncher_stats_avg": [
+          2.9,
+          69,
+          30,
+          1554,
+          0.43
+        ],
+        "plasmaGun_stats": [
+          6,
+          648,
+          60,
+          1102
+        ],
+        "plasmaGun_stats_avg": [
+          0.8,
+          81,
+          8,
+          138,
+          0.09
+        ],
+        "railgun_stats": [
+          21,
+          263,
+          123,
+          9840
+        ],
+        "railgun_stats_avg": [
+          2.6,
+          33,
+          15,
+          1230,
+          0.47
+        ],
+        "lightningGun_stats": [
+          20,
+          1819,
+          621,
+          3672
+        ],
+        "lightningGun_stats_avg": [
+          2.5,
+          227,
+          78,
+          459,
+          0.34
+        ]
+      },
+      "houseofdecay": {
+        "elo": 1111,
+        "wins": 4,
+        "games": 4,
+        "winrate": 1.0,
+        "kills": 62,
+        "deaths": 29,
+        "k/d": 2.14,
+        "mega_total": 40,
+        "mega_average": 10.0,
+        "red_total": 0,
+        "red_average": 0.0,
+        "yellow_total": 128,
+        "yellow_average": 32.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 16644,
+        "damage_given_average": 4161,
+        "damage_taken": 13961,
+        "damage_taken_average": 3490,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          1,
+          105,
+          29,
+          140
+        ],
+        "machinegun_stats_avg": [
+          0.2,
+          26,
+          7,
+          35,
+          0.28
+        ],
+        "shotgun_stats": [
+          6,
+          360,
+          109,
+          545
+        ],
+        "shotgun_stats_avg": [
+          1.5,
+          90,
+          27,
+          136,
+          0.3
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          62,
+          4,
+          202
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          16,
+          1,
+          50,
+          0.06
+        ],
+        "rocketLauncher_stats": [
+          26,
+          387,
+          147,
+          8162
+        ],
+        "rocketLauncher_stats_avg": [
+          6.5,
+          97,
+          37,
+          2040,
+          0.38
+        ],
+        "plasmaGun_stats": [
+          1,
+          1170,
+          82,
+          1589
+        ],
+        "plasmaGun_stats_avg": [
+          0.2,
+          292,
+          20,
+          397,
+          0.07
+        ],
+        "railgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "railgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "lightningGun_stats": [
+          27,
+          2923,
+          1002,
+          6006
+        ],
+        "lightningGun_stats_avg": [
+          6.8,
+          731,
+          250,
+          1502,
+          0.34
+        ]
+      },
+      "lostworld": {
+        "elo": 944,
+        "wins": 3,
+        "games": 7,
+        "winrate": 0.429,
+        "kills": 53,
+        "deaths": 54,
+        "k/d": 0.98,
+        "mega_total": 59,
+        "mega_average": 8.4,
+        "red_total": 41,
+        "red_average": 5.9,
+        "yellow_total": 96,
+        "yellow_average": 13.7,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 19636,
+        "damage_given_average": 2805,
+        "damage_taken": 21336,
+        "damage_taken_average": 3048,
+        "gauntlet_stats": [
+          1,
+          0,
+          1.0,
+          50
+        ],
+        "gauntlet_stats_avg": [
+          0.1,
+          0,
+          0.1,
+          7,
+          1.0
+        ],
+        "machinegun_stats": [
+          1,
+          437,
+          146,
+          730
+        ],
+        "machinegun_stats_avg": [
+          0.1,
+          62,
+          21,
+          104,
+          0.33
+        ],
+        "shotgun_stats": [
+          8,
+          540,
+          227,
+          1110
+        ],
+        "shotgun_stats_avg": [
+          1.1,
+          77,
+          32,
+          159,
+          0.42
+        ],
+        "grenadeLauncher_stats": [
+          2,
+          53,
+          8,
+          521
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.3,
+          8,
+          1,
+          74,
+          0.15
+        ],
+        "rocketLauncher_stats": [
+          21,
+          543,
+          215,
+          10469
+        ],
+        "rocketLauncher_stats_avg": [
+          3.0,
+          78,
+          31,
+          1496,
+          0.4
+        ],
+        "plasmaGun_stats": [
+          2,
+          640,
+          71,
+          1332
+        ],
+        "plasmaGun_stats_avg": [
+          0.3,
+          91,
+          10,
+          190,
+          0.11
+        ],
+        "railgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "railgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "lightningGun_stats": [
+          18,
+          2879,
+          911,
+          5424
+        ],
+        "lightningGun_stats_avg": [
+          2.6,
+          411,
+          130,
+          775,
+          0.32
+        ]
+      },
+      "silence": {
+        "elo": 1040,
+        "wins": 1,
+        "games": 1,
+        "winrate": 1.0,
+        "kills": 13,
+        "deaths": 5,
+        "k/d": 2.6,
+        "mega_total": 10,
+        "mega_average": 10.0,
+        "red_total": 8,
+        "red_average": 8.0,
+        "yellow_total": 12,
+        "yellow_average": 12.0,
+        "green_total": 16,
+        "green_average": 16.0,
+        "damage_given": 3770,
+        "damage_given_average": 3770,
+        "damage_taken": 3306,
+        "damage_taken_average": 3306,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          3,
+          0,
+          0
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          3,
+          0,
+          0,
+          0.0
+        ],
+        "shotgun_stats": [
+          0,
+          20,
+          2,
+          10
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          20,
+          2,
+          10,
+          0.1
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          4,
+          63,
+          35,
+          2004
+        ],
+        "rocketLauncher_stats_avg": [
+          4.0,
+          63,
+          35,
+          2004,
+          0.56
+        ],
+        "plasmaGun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          5,
+          29,
+          14,
+          1120
+        ],
+        "railgun_stats_avg": [
+          5.0,
+          29,
+          14,
+          1120,
+          0.48
+        ],
+        "lightningGun_stats": [
+          4,
+          362,
+          107,
+          636
+        ],
+        "lightningGun_stats_avg": [
+          4.0,
+          362,
+          107,
+          636,
+          0.3
+        ]
+      },
+      "sinister": {
+        "elo": 1058,
+        "wins": 7,
+        "games": 8,
+        "winrate": 0.875,
+        "kills": 81,
+        "deaths": 54,
+        "k/d": 1.5,
+        "mega_total": 54,
+        "mega_average": 6.8,
+        "red_total": 77,
+        "red_average": 9.6,
+        "yellow_total": 132,
+        "yellow_average": 16.5,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 28281,
+        "damage_given_average": 3535,
+        "damage_taken": 25208,
+        "damage_taken_average": 3151,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          3,
+          291,
+          56,
+          280
+        ],
+        "machinegun_stats_avg": [
+          0.4,
+          36,
+          7,
+          35,
+          0.19
+        ],
+        "shotgun_stats": [
+          6,
+          600,
+          269,
+          1220
+        ],
+        "shotgun_stats_avg": [
+          0.8,
+          75,
+          34,
+          152,
+          0.45
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          37,
+          1,
+          100
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          5,
+          0,
+          12,
+          0.03
+        ],
+        "rocketLauncher_stats": [
+          32,
+          548,
+          254,
+          13135
+        ],
+        "rocketLauncher_stats_avg": [
+          4.0,
+          68,
+          32,
+          1642,
+          0.46
+        ],
+        "plasmaGun_stats": [
+          1,
+          294,
+          26,
+          506
+        ],
+        "plasmaGun_stats_avg": [
+          0.1,
+          37,
+          3,
+          63,
+          0.09
+        ],
+        "railgun_stats": [
+          22,
+          212,
+          113,
+          8960
+        ],
+        "railgun_stats_avg": [
+          2.8,
+          26,
+          14,
+          1120,
+          0.53
+        ],
+        "lightningGun_stats": [
+          17,
+          1963,
+          689,
+          4080
+        ],
+        "lightningGun_stats_avg": [
+          2.1,
+          245,
+          86,
+          510,
+          0.35
+        ]
+      },
+      "toxicity": {
+        "elo": 1024,
+        "wins": 6,
+        "games": 8,
+        "winrate": 0.75,
+        "kills": 99,
+        "deaths": 74,
+        "k/d": 1.34,
+        "mega_total": 44,
+        "mega_average": 5.5,
+        "red_total": 82,
+        "red_average": 10.2,
+        "yellow_total": 130,
+        "yellow_average": 16.2,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 30395,
+        "damage_given_average": 3799,
+        "damage_taken": 30129,
+        "damage_taken_average": 3766,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          45,
+          7,
+          35
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          6,
+          1,
+          4,
+          0.16
+        ],
+        "shotgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          3,
+          1,
+          100
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          0,
+          0,
+          12,
+          0.33
+        ],
+        "rocketLauncher_stats": [
+          29,
+          637,
+          259,
+          12888
+        ],
+        "rocketLauncher_stats_avg": [
+          3.6,
+          80,
+          32,
+          1611,
+          0.41
+        ],
+        "plasmaGun_stats": [
+          5,
+          1138,
+          106,
+          1888
+        ],
+        "plasmaGun_stats_avg": [
+          0.6,
+          142,
+          13,
+          236,
+          0.09
+        ],
+        "railgun_stats": [
+          35,
+          277,
+          129,
+          10240
+        ],
+        "railgun_stats_avg": [
+          4.4,
+          35,
+          16,
+          1280,
+          0.47
+        ],
+        "lightningGun_stats": [
+          30,
+          2908,
+          880,
+          5244
+        ],
+        "lightningGun_stats_avg": [
+          3.8,
+          364,
+          110,
+          656,
+          0.3
+        ]
+      },
+      "cure": {
+        "elo": 1033,
+        "wins": 2,
+        "games": 2,
+        "winrate": 1.0,
+        "kills": 15,
+        "deaths": 8,
+        "k/d": 1.88,
+        "mega_total": 12,
+        "mega_average": 6.0,
+        "red_total": 28,
+        "red_average": 14.0,
+        "yellow_total": 13,
+        "yellow_average": 6.5,
+        "green_total": 28,
+        "green_average": 14.0,
+        "damage_given": 5674,
+        "damage_given_average": 2837,
+        "damage_taken": 5901,
+        "damage_taken_average": 2950,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          1,
+          14,
+          3,
+          15
+        ],
+        "machinegun_stats_avg": [
+          0.5,
+          7,
+          2,
+          8,
+          0.21
+        ],
+        "shotgun_stats": [
+          0,
+          60,
+          28,
+          140
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          30,
+          14,
+          70,
+          0.47
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          1,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          6,
+          150,
+          70,
+          2891
+        ],
+        "rocketLauncher_stats_avg": [
+          3.0,
+          75,
+          35,
+          1446,
+          0.47
+        ],
+        "plasmaGun_stats": [
+          2,
+          176,
+          28,
+          522
+        ],
+        "plasmaGun_stats_avg": [
+          1.0,
+          88,
+          14,
+          261,
+          0.16
+        ],
+        "railgun_stats": [
+          5,
+          40,
+          15,
+          1200
+        ],
+        "railgun_stats_avg": [
+          2.5,
+          20,
+          8,
+          600,
+          0.38
+        ],
+        "lightningGun_stats": [
+          1,
+          497,
+          151,
+          906
+        ],
+        "lightningGun_stats_avg": [
+          0.5,
+          248,
+          76,
+          453,
+          0.3
+        ]
+      },
+      "delirium": {
+        "elo": 931,
+        "wins": 0,
+        "games": 1,
+        "winrate": 0.0,
+        "kills": 6,
+        "deaths": 10,
+        "k/d": 0.6,
+        "mega_total": 5,
+        "mega_average": 5.0,
+        "red_total": 9,
+        "red_average": 9.0,
+        "yellow_total": 21,
+        "yellow_average": 21.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 3548,
+        "damage_given_average": 3548,
+        "damage_taken": 3954,
+        "damage_taken_average": 3954,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          9,
+          1,
+          5
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          9,
+          1,
+          5,
+          0.11
+        ],
+        "shotgun_stats": [
+          0,
+          60,
+          28,
+          140
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          60,
+          28,
+          140,
+          0.47
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          2,
+          70,
+          32,
+          1463
+        ],
+        "rocketLauncher_stats_avg": [
+          2.0,
+          70,
+          32,
+          1463,
+          0.46
+        ],
+        "plasmaGun_stats": [
+          0,
+          138,
+          17,
+          236
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          138,
+          17,
+          236,
+          0.12
+        ],
+        "railgun_stats": [
+          2,
+          26,
+          12,
+          960
+        ],
+        "railgun_stats_avg": [
+          2.0,
+          26,
+          12,
+          960,
+          0.46
+        ],
+        "lightningGun_stats": [
+          2,
+          371,
+          126,
+          744
+        ],
+        "lightningGun_stats_avg": [
+          2.0,
+          371,
+          126,
+          744,
+          0.34
+        ]
+      },
+      "hektik": {
+        "elo": 1083,
+        "wins": 6,
+        "games": 6,
+        "winrate": 1.0,
+        "kills": 92,
+        "deaths": 44,
+        "k/d": 2.09,
+        "mega_total": 38,
+        "mega_average": 6.3,
+        "red_total": 56,
+        "red_average": 9.3,
+        "yellow_total": 47,
+        "yellow_average": 7.8,
+        "green_total": 38,
+        "green_average": 6.3,
+        "damage_given": 24254,
+        "damage_given_average": 4042,
+        "damage_taken": 21458,
+        "damage_taken_average": 3576,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          97,
+          23,
+          115
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          16,
+          4,
+          19,
+          0.24
+        ],
+        "shotgun_stats": [
+          6,
+          260,
+          96,
+          460
+        ],
+        "shotgun_stats_avg": [
+          1.0,
+          43,
+          16,
+          77,
+          0.37
+        ],
+        "grenadeLauncher_stats": [
+          1,
+          25,
+          1,
+          74
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.2,
+          4,
+          0,
+          12,
+          0.04
+        ],
+        "rocketLauncher_stats": [
+          41,
+          595,
+          256,
+          12304
+        ],
+        "rocketLauncher_stats_avg": [
+          6.8,
+          99,
+          43,
+          2051,
+          0.43
+        ],
+        "plasmaGun_stats": [
+          0,
+          71,
+          5,
+          85
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          12,
+          1,
+          14,
+          0.07
+        ],
+        "railgun_stats": [
+          24,
+          186,
+          88,
+          7040
+        ],
+        "railgun_stats_avg": [
+          4.0,
+          31,
+          15,
+          1173,
+          0.47
+        ],
+        "lightningGun_stats": [
+          20,
+          2412,
+          699,
+          4176
+        ],
+        "lightningGun_stats_avg": [
+          3.3,
+          402,
+          116,
+          696,
+          0.29
+        ]
+      }
+    }
+  },
+  "bread": {
+    "aliases": [
+      "bread-head"
+    ],
+    "elo_overall": 768,
+    "winrate_overall": 0.22,
+    "wins_overall": 11,
+    "games_overall": 50,
+    "k/d_overall": 0.6,
+    "kills_overall": 334,
+    "deaths_overall": 556,
+    "maps": {
+      "aerowalk": {
+        "elo": 895,
+        "wins": 2,
+        "games": 9,
+        "winrate": 0.222,
+        "kills": 89,
+        "deaths": 128,
+        "k/d": 0.7,
+        "mega_total": 67,
+        "mega_average": 7.4,
+        "red_total": 59,
+        "red_average": 6.6,
+        "yellow_total": 80,
+        "yellow_average": 8.9,
+        "green_total": 144,
+        "green_average": 16.0,
+        "damage_given": 34578,
+        "damage_given_average": 3842,
+        "damage_taken": 38943,
+        "damage_taken_average": 4327,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          245,
+          47,
+          235
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          27,
+          5,
+          26,
+          0.19
+        ],
+        "shotgun_stats": [
+          1,
+          440,
+          118,
+          590
+        ],
+        "shotgun_stats_avg": [
+          0.1,
+          49,
+          13,
+          66,
+          0.27
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          48,
+          4,
+          235
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          5,
+          0,
+          26,
+          0.08
+        ],
+        "rocketLauncher_stats": [
+          25,
+          896,
+          231,
+          11708
+        ],
+        "rocketLauncher_stats_avg": [
+          2.8,
+          100,
+          26,
+          1301,
+          0.26
+        ],
+        "plasmaGun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          44,
+          465,
+          219,
+          17520
+        ],
+        "railgun_stats_avg": [
+          4.9,
+          52,
+          24,
+          1947,
+          0.47
+        ],
+        "lightningGun_stats": [
+          18,
+          2622,
+          717,
+          4290
+        ],
+        "lightningGun_stats_avg": [
+          2.0,
+          291,
+          80,
+          477,
+          0.27
+        ]
+      },
+      "battleforged": {
+        "elo": 927,
+        "wins": 1,
+        "games": 5,
+        "winrate": 0.2,
+        "kills": 30,
+        "deaths": 46,
+        "k/d": 0.65,
+        "mega_total": 27,
+        "mega_average": 5.4,
+        "red_total": 45,
+        "red_average": 9.0,
+        "yellow_total": 42,
+        "yellow_average": 8.4,
+        "green_total": 32,
+        "green_average": 6.4,
+        "damage_given": 15268,
+        "damage_given_average": 3054,
+        "damage_taken": 15075,
+        "damage_taken_average": 3015,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          1,
+          113,
+          26,
+          130
+        ],
+        "machinegun_stats_avg": [
+          0.2,
+          23,
+          5,
+          26,
+          0.23
+        ],
+        "shotgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          8,
+          288,
+          120,
+          5588
+        ],
+        "rocketLauncher_stats_avg": [
+          1.6,
+          58,
+          24,
+          1118,
+          0.42
+        ],
+        "plasmaGun_stats": [
+          1,
+          137,
+          21,
+          338
+        ],
+        "plasmaGun_stats_avg": [
+          0.2,
+          27,
+          4,
+          68,
+          0.15
+        ],
+        "railgun_stats": [
+          7,
+          138,
+          64,
+          5120
+        ],
+        "railgun_stats_avg": [
+          1.4,
+          28,
+          13,
+          1024,
+          0.46
+        ],
+        "lightningGun_stats": [
+          12,
+          2195,
+          691,
+          4092
+        ],
+        "lightningGun_stats_avg": [
+          2.4,
+          439,
+          138,
+          818,
+          0.31
+        ]
+      },
+      "bloodrun": {
+        "elo": 965,
+        "wins": 1,
+        "games": 6,
+        "winrate": 0.167,
+        "kills": 33,
+        "deaths": 38,
+        "k/d": 0.87,
+        "mega_total": 33,
+        "mega_average": 5.5,
+        "red_total": 45,
+        "red_average": 7.5,
+        "yellow_total": 113,
+        "yellow_average": 18.8,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 17994,
+        "damage_given_average": 2999,
+        "damage_taken": 16380,
+        "damage_taken_average": 2730,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          1,
+          165,
+          38,
+          190
+        ],
+        "machinegun_stats_avg": [
+          0.2,
+          28,
+          6,
+          32,
+          0.23
+        ],
+        "shotgun_stats": [
+          0,
+          140,
+          23,
+          115
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          23,
+          4,
+          19,
+          0.16
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          141,
+          5,
+          231
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          24,
+          1,
+          38,
+          0.04
+        ],
+        "rocketLauncher_stats": [
+          8,
+          368,
+          129,
+          6846
+        ],
+        "rocketLauncher_stats_avg": [
+          1.3,
+          61,
+          22,
+          1141,
+          0.35
+        ],
+        "plasmaGun_stats": [
+          0,
+          288,
+          23,
+          460
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          48,
+          4,
+          77,
+          0.08
+        ],
+        "railgun_stats": [
+          12,
+          188,
+          96,
+          7680
+        ],
+        "railgun_stats_avg": [
+          2.0,
+          31,
+          16,
+          1280,
+          0.51
+        ],
+        "lightningGun_stats": [
+          12,
+          1400,
+          417,
+          2472
+        ],
+        "lightningGun_stats_avg": [
+          2.0,
+          233,
+          70,
+          412,
+          0.3
+        ]
+      },
+      "campgrounds": {
+        "elo": 862,
+        "wins": 0,
+        "games": 2,
+        "winrate": 0.0,
+        "kills": 0,
+        "deaths": 21,
+        "k/d": 0.0,
+        "mega_total": 3,
+        "mega_average": 1.5,
+        "red_total": 9,
+        "red_average": 4.5,
+        "yellow_total": 10,
+        "yellow_average": 5.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 2730,
+        "damage_given_average": 1365,
+        "damage_taken": 4272,
+        "damage_taken_average": 2136,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          60,
+          22,
+          110
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          30,
+          11,
+          55,
+          0.37
+        ],
+        "shotgun_stats": [
+          0,
+          180,
+          54,
+          270
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          90,
+          27,
+          135,
+          0.3
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          0,
+          96,
+          20,
+          861
+        ],
+        "rocketLauncher_stats_avg": [
+          0.0,
+          48,
+          10,
+          430,
+          0.21
+        ],
+        "plasmaGun_stats": [
+          0,
+          69,
+          9,
+          165
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          34,
+          4,
+          82,
+          0.13
+        ],
+        "railgun_stats": [
+          0,
+          29,
+          11,
+          880
+        ],
+        "railgun_stats_avg": [
+          0.0,
+          14,
+          6,
+          440,
+          0.38
+        ],
+        "lightningGun_stats": [
+          0,
+          252,
+          74,
+          444
+        ],
+        "lightningGun_stats_avg": [
+          0.0,
+          126,
+          37,
+          222,
+          0.29
+        ]
+      },
+      "furiousheights": {
+        "elo": 937,
+        "wins": 0,
+        "games": 3,
+        "winrate": 0.0,
+        "kills": 12,
+        "deaths": 28,
+        "k/d": 0.43,
+        "mega_total": 11,
+        "mega_average": 3.7,
+        "red_total": 26,
+        "red_average": 8.7,
+        "yellow_total": 39,
+        "yellow_average": 13.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 9110,
+        "damage_given_average": 3037,
+        "damage_taken": 9658,
+        "damage_taken_average": 3219,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          93,
+          16,
+          80
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          31,
+          5,
+          27,
+          0.17
+        ],
+        "shotgun_stats": [
+          0,
+          460,
+          100,
+          500
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          153,
+          33,
+          167,
+          0.22
+        ],
+        "grenadeLauncher_stats": [
+          1,
+          3,
+          1,
+          100
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.3,
+          1,
+          0,
+          33,
+          0.33
+        ],
+        "rocketLauncher_stats": [
+          6,
+          217,
+          71,
+          3143
+        ],
+        "rocketLauncher_stats_avg": [
+          2.0,
+          72,
+          24,
+          1048,
+          0.33
+        ],
+        "plasmaGun_stats": [
+          1,
+          451,
+          45,
+          865
+        ],
+        "plasmaGun_stats_avg": [
+          0.3,
+          150,
+          15,
+          288,
+          0.1
+        ],
+        "railgun_stats": [
+          1,
+          93,
+          36,
+          2880
+        ],
+        "railgun_stats_avg": [
+          0.3,
+          31,
+          12,
+          960,
+          0.39
+        ],
+        "lightningGun_stats": [
+          3,
+          898,
+          258,
+          1542
+        ],
+        "lightningGun_stats_avg": [
+          1.0,
+          299,
+          86,
+          514,
+          0.29
+        ]
+      },
+      "houseofdecay": {
+        "elo": 917,
+        "wins": 1,
+        "games": 5,
+        "winrate": 0.2,
+        "kills": 38,
+        "deaths": 66,
+        "k/d": 0.58,
+        "mega_total": 36,
+        "mega_average": 7.2,
+        "red_total": 0,
+        "red_average": 0.0,
+        "yellow_total": 125,
+        "yellow_average": 25.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 18301,
+        "damage_given_average": 3660,
+        "damage_taken": 20795,
+        "damage_taken_average": 4159,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          184,
+          47,
+          235
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          37,
+          9,
+          47,
+          0.26
+        ],
+        "shotgun_stats": [
+          0,
+          60,
+          10,
+          50
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          12,
+          2,
+          10,
+          0.17
+        ],
+        "grenadeLauncher_stats": [
+          1,
+          95,
+          10,
+          548
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.2,
+          19,
+          2,
+          110,
+          0.11
+        ],
+        "rocketLauncher_stats": [
+          15,
+          522,
+          160,
+          7685
+        ],
+        "rocketLauncher_stats_avg": [
+          3.0,
+          104,
+          32,
+          1537,
+          0.31
+        ],
+        "plasmaGun_stats": [
+          0,
+          847,
+          39,
+          687
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          169,
+          8,
+          137,
+          0.05
+        ],
+        "railgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "railgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "lightningGun_stats": [
+          22,
+          4588,
+          1528,
+          9096
+        ],
+        "lightningGun_stats_avg": [
+          4.4,
+          918,
+          306,
+          1819,
+          0.33
+        ]
+      },
+      "lostworld": {
+        "elo": 923,
+        "wins": 0,
+        "games": 3,
+        "winrate": 0.0,
+        "kills": 13,
+        "deaths": 32,
+        "k/d": 0.41,
+        "mega_total": 17,
+        "mega_average": 5.7,
+        "red_total": 22,
+        "red_average": 7.3,
+        "yellow_total": 49,
+        "yellow_average": 16.3,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 8640,
+        "damage_given_average": 2880,
+        "damage_taken": 9553,
+        "damage_taken_average": 3184,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          224,
+          50,
+          250
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          75,
+          17,
+          83,
+          0.22
+        ],
+        "shotgun_stats": [
+          0,
+          340,
+          74,
+          370
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          113,
+          25,
+          123,
+          0.22
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          1,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          10,
+          273,
+          94,
+          4728
+        ],
+        "rocketLauncher_stats_avg": [
+          3.3,
+          91,
+          31,
+          1576,
+          0.34
+        ],
+        "plasmaGun_stats": [
+          0,
+          158,
+          14,
+          280
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          53,
+          5,
+          93,
+          0.09
+        ],
+        "railgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "railgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "lightningGun_stats": [
+          3,
+          1802,
+          503,
+          3012
+        ],
+        "lightningGun_stats_avg": [
+          1.0,
+          601,
+          168,
+          1004,
+          0.28
+        ]
+      },
+      "silence": {
+        "elo": 954,
+        "wins": 0,
+        "games": 1,
+        "winrate": 0.0,
+        "kills": 5,
+        "deaths": 14,
+        "k/d": 0.36,
+        "mega_total": 6,
+        "mega_average": 6.0,
+        "red_total": 10,
+        "red_average": 10.0,
+        "yellow_total": 3,
+        "yellow_average": 3.0,
+        "green_total": 14,
+        "green_average": 14.0,
+        "damage_given": 3306,
+        "damage_given_average": 3306,
+        "damage_taken": 3770,
+        "damage_taken_average": 3770,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          51,
+          4,
+          20
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          51,
+          4,
+          20,
+          0.08
+        ],
+        "shotgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          1,
+          98,
+          37,
+          1714
+        ],
+        "rocketLauncher_stats_avg": [
+          1.0,
+          98,
+          37,
+          1714,
+          0.38
+        ],
+        "plasmaGun_stats": [
+          0,
+          16,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          16,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          2,
+          29,
+          15,
+          1200
+        ],
+        "railgun_stats_avg": [
+          2.0,
+          29,
+          15,
+          1200,
+          0.52
+        ],
+        "lightningGun_stats": [
+          2,
+          162,
+          62,
+          372
+        ],
+        "lightningGun_stats_avg": [
+          2.0,
+          162,
+          62,
+          372,
+          0.38
+        ]
+      },
+      "sinister": {
+        "elo": 899,
+        "wins": 1,
+        "games": 3,
+        "winrate": 0.333,
+        "kills": 10,
+        "deaths": 33,
+        "k/d": 0.3,
+        "mega_total": 12,
+        "mega_average": 4.0,
+        "red_total": 24,
+        "red_average": 8.0,
+        "yellow_total": 43,
+        "yellow_average": 14.3,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 7545,
+        "damage_given_average": 2515,
+        "damage_taken": 10704,
+        "damage_taken_average": 3568,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          23,
+          1,
+          5
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          8,
+          0,
+          2,
+          0.04
+        ],
+        "shotgun_stats": [
+          0,
+          140,
+          38,
+          190
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          47,
+          13,
+          63,
+          0.27
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          14,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          5,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          3,
+          207,
+          58,
+          2894
+        ],
+        "rocketLauncher_stats_avg": [
+          1.0,
+          69,
+          19,
+          965,
+          0.28
+        ],
+        "plasmaGun_stats": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          2,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          5,
+          88,
+          41,
+          3280
+        ],
+        "railgun_stats_avg": [
+          1.7,
+          29,
+          14,
+          1093,
+          0.47
+        ],
+        "lightningGun_stats": [
+          2,
+          774,
+          197,
+          1176
+        ],
+        "lightningGun_stats_avg": [
+          0.7,
+          258,
+          66,
+          392,
+          0.25
+        ]
+      },
+      "toxicity": {
+        "elo": 927,
+        "wins": 1,
+        "games": 5,
+        "winrate": 0.2,
+        "kills": 38,
+        "deaths": 84,
+        "k/d": 0.45,
+        "mega_total": 31,
+        "mega_average": 6.2,
+        "red_total": 39,
+        "red_average": 7.8,
+        "yellow_total": 70,
+        "yellow_average": 14.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 18330,
+        "damage_given_average": 3666,
+        "damage_taken": 22898,
+        "damage_taken_average": 4580,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          2,
+          305,
+          58,
+          290
+        ],
+        "machinegun_stats_avg": [
+          0.4,
+          61,
+          12,
+          58,
+          0.19
+        ],
+        "shotgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          3,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          1,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          12,
+          533,
+          166,
+          7283
+        ],
+        "rocketLauncher_stats_avg": [
+          2.4,
+          107,
+          33,
+          1457,
+          0.31
+        ],
+        "plasmaGun_stats": [
+          1,
+          509,
+          42,
+          793
+        ],
+        "plasmaGun_stats_avg": [
+          0.2,
+          102,
+          8,
+          159,
+          0.08
+        ],
+        "railgun_stats": [
+          16,
+          185,
+          92,
+          7360
+        ],
+        "railgun_stats_avg": [
+          3.2,
+          37,
+          18,
+          1472,
+          0.5
+        ],
+        "lightningGun_stats": [
+          7,
+          1534,
+          435,
+          2604
+        ],
+        "lightningGun_stats_avg": [
+          1.4,
+          307,
+          87,
+          521,
+          0.28
+        ]
+      },
+      "cure": {
+        "elo": 928,
+        "wins": 1,
+        "games": 4,
+        "winrate": 0.25,
+        "kills": 13,
+        "deaths": 25,
+        "k/d": 0.52,
+        "mega_total": 25,
+        "mega_average": 6.2,
+        "red_total": 32,
+        "red_average": 8.0,
+        "yellow_total": 27,
+        "yellow_average": 6.8,
+        "green_total": 64,
+        "green_average": 16.0,
+        "damage_given": 8348,
+        "damage_given_average": 2087,
+        "damage_taken": 11062,
+        "damage_taken_average": 2766,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          37,
+          2,
+          10
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          9,
+          0,
+          2,
+          0.05
+        ],
+        "shotgun_stats": [
+          0,
+          160,
+          41,
+          205
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          40,
+          10,
+          51,
+          0.26
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          17,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          4,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          3,
+          233,
+          68,
+          3055
+        ],
+        "rocketLauncher_stats_avg": [
+          0.8,
+          58,
+          17,
+          764,
+          0.29
+        ],
+        "plasmaGun_stats": [
+          0,
+          59,
+          8,
+          160
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          15,
+          2,
+          40,
+          0.14
+        ],
+        "railgun_stats": [
+          7,
+          87,
+          41,
+          3280
+        ],
+        "railgun_stats_avg": [
+          1.8,
+          22,
+          10,
+          820,
+          0.47
+        ],
+        "lightningGun_stats": [
+          3,
+          899,
+          275,
+          1638
+        ],
+        "lightningGun_stats_avg": [
+          0.8,
+          225,
+          69,
+          410,
+          0.31
+        ]
+      },
+      "dismemberment": {
+        "elo": 1021,
+        "wins": 1,
+        "games": 1,
+        "winrate": 1.0,
+        "kills": 13,
+        "deaths": 6,
+        "k/d": 2.17,
+        "mega_total": 10,
+        "mega_average": 10.0,
+        "red_total": 8,
+        "red_average": 8.0,
+        "yellow_total": 9,
+        "yellow_average": 9.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 3151,
+        "damage_given_average": 3151,
+        "damage_taken": 2562,
+        "damage_taken_average": 2562,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          51,
+          15,
+          75
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          51,
+          15,
+          75,
+          0.29
+        ],
+        "shotgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          4,
+          70,
+          24,
+          1486
+        ],
+        "rocketLauncher_stats_avg": [
+          4.0,
+          70,
+          24,
+          1486,
+          0.34
+        ],
+        "plasmaGun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          5,
+          23,
+          12,
+          960
+        ],
+        "railgun_stats_avg": [
+          5.0,
+          23,
+          12,
+          960,
+          0.52
+        ],
+        "lightningGun_stats": [
+          4,
+          297,
+          105,
+          630
+        ],
+        "lightningGun_stats_avg": [
+          4.0,
+          297,
+          105,
+          630,
+          0.35
+        ]
+      },
+      "hektik": {
+        "elo": 1022,
+        "wins": 2,
+        "games": 3,
+        "winrate": 0.667,
+        "kills": 40,
+        "deaths": 35,
+        "k/d": 1.14,
+        "mega_total": 24,
+        "mega_average": 8.0,
+        "red_total": 28,
+        "red_average": 9.3,
+        "yellow_total": 32,
+        "yellow_average": 10.7,
+        "green_total": 19,
+        "green_average": 6.3,
+        "damage_given": 12121,
+        "damage_given_average": 4040,
+        "damage_taken": 12638,
+        "damage_taken_average": 4213,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          1,
+          146,
+          24,
+          120
+        ],
+        "machinegun_stats_avg": [
+          0.3,
+          49,
+          8,
+          40,
+          0.16
+        ],
+        "shotgun_stats": [
+          3,
+          220,
+          89,
+          440
+        ],
+        "shotgun_stats_avg": [
+          1.0,
+          73,
+          30,
+          147,
+          0.4
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          10,
+          1,
+          12
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          3,
+          0,
+          4,
+          0.1
+        ],
+        "rocketLauncher_stats": [
+          8,
+          261,
+          88,
+          4183
+        ],
+        "rocketLauncher_stats_avg": [
+          2.7,
+          87,
+          29,
+          1394,
+          0.34
+        ],
+        "plasmaGun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          16,
+          123,
+          53,
+          4240
+        ],
+        "railgun_stats_avg": [
+          5.3,
+          41,
+          18,
+          1413,
+          0.43
+        ],
+        "lightningGun_stats": [
+          12,
+          1765,
+          527,
+          3126
+        ],
+        "lightningGun_stats_avg": [
+          4.0,
+          588,
+          176,
+          1042,
+          0.3
+        ]
+      }
+    }
+  },
+  "mag": {
+    "aliases": [
+      "Mag"
+    ],
+    "elo_overall": 1168,
+    "winrate_overall": 0.37,
+    "wins_overall": 34,
+    "games_overall": 92,
+    "k/d_overall": 0.75,
+    "kills_overall": 698,
+    "deaths_overall": 929,
+    "maps": {
+      "aerowalk": {
+        "elo": 1026,
+        "wins": 5,
+        "games": 15,
+        "winrate": 0.333,
+        "kills": 149,
+        "deaths": 227,
+        "k/d": 0.66,
+        "mega_total": 118,
+        "mega_average": 7.9,
+        "red_total": 139,
+        "red_average": 9.3,
+        "yellow_total": 107,
+        "yellow_average": 7.1,
+        "green_total": 247,
+        "green_average": 16.5,
+        "damage_given": 61593,
+        "damage_given_average": 4106,
+        "damage_taken": 63588,
+        "damage_taken_average": 4239,
+        "gauntlet_stats": [
+          0,
+          0,
+          12.0,
+          600
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0.8,
+          40,
+          8.0
+        ],
+        "machinegun_stats": [
+          1,
+          569,
+          83,
+          415
+        ],
+        "machinegun_stats_avg": [
+          0.1,
+          38,
+          6,
+          28,
+          0.15
+        ],
+        "shotgun_stats": [
+          0,
+          280,
+          24,
+          120
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          19,
+          2,
+          8,
+          0.09
+        ],
+        "grenadeLauncher_stats": [
+          1,
+          64,
+          6,
+          357
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.1,
+          4,
+          0,
+          24,
+          0.09
+        ],
+        "rocketLauncher_stats": [
+          74,
+          2108,
+          654,
+          32637
+        ],
+        "rocketLauncher_stats_avg": [
+          4.9,
+          141,
+          44,
+          2176,
+          0.31
+        ],
+        "plasmaGun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          47,
+          641,
+          232,
+          18560
+        ],
+        "railgun_stats_avg": [
+          3.1,
+          43,
+          15,
+          1237,
+          0.36
+        ],
+        "lightningGun_stats": [
+          26,
+          5889,
+          1486,
+          8904
+        ],
+        "lightningGun_stats_avg": [
+          1.7,
+          393,
+          99,
+          594,
+          0.25
+        ]
+      },
+      "battleforged": {
+        "elo": 990,
+        "wins": 2,
+        "games": 5,
+        "winrate": 0.4,
+        "kills": 35,
+        "deaths": 41,
+        "k/d": 0.85,
+        "mega_total": 42,
+        "mega_average": 8.4,
+        "red_total": 46,
+        "red_average": 9.2,
+        "yellow_total": 49,
+        "yellow_average": 9.8,
+        "green_total": 21,
+        "green_average": 4.2,
+        "damage_given": 14490,
+        "damage_given_average": 2898,
+        "damage_taken": 14942,
+        "damage_taken_average": 2988,
+        "gauntlet_stats": [
+          1,
+          0,
+          3.0,
+          150
+        ],
+        "gauntlet_stats_avg": [
+          0.2,
+          0,
+          0.6,
+          30,
+          3.0
+        ],
+        "machinegun_stats": [
+          0,
+          70,
+          7,
+          35
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          14,
+          1,
+          7,
+          0.1
+        ],
+        "shotgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          16,
+          429,
+          142,
+          7159
+        ],
+        "rocketLauncher_stats_avg": [
+          3.2,
+          86,
+          28,
+          1432,
+          0.33
+        ],
+        "plasmaGun_stats": [
+          0,
+          16,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          3,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          8,
+          130,
+          51,
+          4080
+        ],
+        "railgun_stats_avg": [
+          1.6,
+          26,
+          10,
+          816,
+          0.39
+        ],
+        "lightningGun_stats": [
+          8,
+          1539,
+          518,
+          3066
+        ],
+        "lightningGun_stats_avg": [
+          1.6,
+          308,
+          104,
+          613,
+          0.34
+        ]
+      },
+      "bloodrun": {
+        "elo": 900,
+        "wins": 4,
+        "games": 14,
+        "winrate": 0.286,
+        "kills": 64,
+        "deaths": 125,
+        "k/d": 0.51,
+        "mega_total": 102,
+        "mega_average": 7.3,
+        "red_total": 130,
+        "red_average": 9.3,
+        "yellow_total": 221,
+        "yellow_average": 15.8,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 37727,
+        "damage_given_average": 2695,
+        "damage_taken": 46272,
+        "damage_taken_average": 3305,
+        "gauntlet_stats": [
+          0,
+          0,
+          1.0,
+          50
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0.1,
+          4,
+          1.0
+        ],
+        "machinegun_stats": [
+          0,
+          453,
+          95,
+          475
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          32,
+          7,
+          34,
+          0.21
+        ],
+        "shotgun_stats": [
+          0,
+          220,
+          62,
+          310
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          16,
+          4,
+          22,
+          0.28
+        ],
+        "grenadeLauncher_stats": [
+          3,
+          247,
+          24,
+          1479
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.2,
+          18,
+          2,
+          106,
+          0.1
+        ],
+        "rocketLauncher_stats": [
+          25,
+          1257,
+          399,
+          18824
+        ],
+        "rocketLauncher_stats_avg": [
+          1.8,
+          90,
+          28,
+          1345,
+          0.32
+        ],
+        "plasmaGun_stats": [
+          1,
+          670,
+          60,
+          1115
+        ],
+        "plasmaGun_stats_avg": [
+          0.1,
+          48,
+          4,
+          80,
+          0.09
+        ],
+        "railgun_stats": [
+          18,
+          330,
+          111,
+          8880
+        ],
+        "railgun_stats_avg": [
+          1.3,
+          24,
+          8,
+          634,
+          0.34
+        ],
+        "lightningGun_stats": [
+          17,
+          4195,
+          1103,
+          6594
+        ],
+        "lightningGun_stats_avg": [
+          1.2,
+          300,
+          79,
+          471,
+          0.26
+        ]
+      },
+      "campgrounds": {
+        "elo": 1153,
+        "wins": 3,
+        "games": 5,
+        "winrate": 0.6,
+        "kills": 35,
+        "deaths": 33,
+        "k/d": 1.06,
+        "mega_total": 52,
+        "mega_average": 10.4,
+        "red_total": 61,
+        "red_average": 12.2,
+        "yellow_total": 32,
+        "yellow_average": 6.4,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 11538,
+        "damage_given_average": 2308,
+        "damage_taken": 11306,
+        "damage_taken_average": 2261,
+        "gauntlet_stats": [
+          0,
+          0,
+          3.0,
+          150
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0.6,
+          30,
+          3.0
+        ],
+        "machinegun_stats": [
+          0,
+          128,
+          29,
+          145
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          26,
+          6,
+          29,
+          0.23
+        ],
+        "shotgun_stats": [
+          2,
+          160,
+          91,
+          450
+        ],
+        "shotgun_stats_avg": [
+          0.4,
+          32,
+          18,
+          90,
+          0.57
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          7,
+          1,
+          100
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          1,
+          0,
+          20,
+          0.14
+        ],
+        "rocketLauncher_stats": [
+          17,
+          422,
+          123,
+          5737
+        ],
+        "rocketLauncher_stats_avg": [
+          3.4,
+          84,
+          25,
+          1147,
+          0.29
+        ],
+        "plasmaGun_stats": [
+          0,
+          158,
+          9,
+          180
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          32,
+          2,
+          36,
+          0.06
+        ],
+        "railgun_stats": [
+          7,
+          96,
+          33,
+          2640
+        ],
+        "railgun_stats_avg": [
+          1.4,
+          19,
+          7,
+          528,
+          0.34
+        ],
+        "lightningGun_stats": [
+          9,
+          1350,
+          357,
+          2136
+        ],
+        "lightningGun_stats_avg": [
+          1.8,
+          270,
+          71,
+          427,
+          0.26
+        ]
+      },
+      "cure": {
+        "elo": 1028,
+        "wins": 3,
+        "games": 6,
+        "winrate": 0.5,
+        "kills": 32,
+        "deaths": 28,
+        "k/d": 1.14,
+        "mega_total": 48,
+        "mega_average": 8.0,
+        "red_total": 50,
+        "red_average": 8.3,
+        "yellow_total": 42,
+        "yellow_average": 7.0,
+        "green_total": 50,
+        "green_average": 8.3,
+        "damage_given": 16963,
+        "damage_given_average": 2827,
+        "damage_taken": 14022,
+        "damage_taken_average": 2337,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          34,
+          0,
+          0
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          6,
+          0,
+          0,
+          0.0
+        ],
+        "shotgun_stats": [
+          1,
+          200,
+          30,
+          150
+        ],
+        "shotgun_stats_avg": [
+          0.2,
+          33,
+          5,
+          25,
+          0.15
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          15,
+          1,
+          100
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          2,
+          0,
+          17,
+          0.07
+        ],
+        "rocketLauncher_stats": [
+          15,
+          605,
+          190,
+          9460
+        ],
+        "rocketLauncher_stats_avg": [
+          2.5,
+          101,
+          32,
+          1577,
+          0.31
+        ],
+        "plasmaGun_stats": [
+          1,
+          186,
+          24,
+          393
+        ],
+        "plasmaGun_stats_avg": [
+          0.2,
+          31,
+          4,
+          66,
+          0.13
+        ],
+        "railgun_stats": [
+          7,
+          106,
+          43,
+          3440
+        ],
+        "railgun_stats_avg": [
+          1.2,
+          18,
+          7,
+          573,
+          0.41
+        ],
+        "lightningGun_stats": [
+          8,
+          1991,
+          572,
+          3420
+        ],
+        "lightningGun_stats_avg": [
+          1.3,
+          332,
+          95,
+          570,
+          0.29
+        ]
+      },
+      "dismemberment": {
+        "elo": 980,
+        "wins": 0,
+        "games": 1,
+        "winrate": 0.0,
+        "kills": 5,
+        "deaths": 13,
+        "k/d": 0.38,
+        "mega_total": 6,
+        "mega_average": 6.0,
+        "red_total": 10,
+        "red_average": 10.0,
+        "yellow_total": 2,
+        "yellow_average": 2.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 2562,
+        "damage_given_average": 2562,
+        "damage_taken": 3151,
+        "damage_taken_average": 3151,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          82,
+          24,
+          120
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          82,
+          24,
+          120,
+          0.29
+        ],
+        "shotgun_stats": [
+          0,
+          100,
+          23,
+          115
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          100,
+          23,
+          115,
+          0.23
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          1,
+          1,
+          64
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          1,
+          1,
+          64,
+          1.0
+        ],
+        "rocketLauncher_stats": [
+          3,
+          89,
+          23,
+          1217
+        ],
+        "rocketLauncher_stats_avg": [
+          3.0,
+          89,
+          23,
+          1217,
+          0.26
+        ],
+        "plasmaGun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          1,
+          11,
+          4,
+          320
+        ],
+        "railgun_stats_avg": [
+          1.0,
+          11,
+          4,
+          320,
+          0.36
+        ],
+        "lightningGun_stats": [
+          1,
+          423,
+          122,
+          726
+        ],
+        "lightningGun_stats_avg": [
+          1.0,
+          423,
+          122,
+          726,
+          0.29
+        ]
+      },
+      "furiousheights": {
+        "elo": 946,
+        "wins": 3,
+        "games": 9,
+        "winrate": 0.333,
+        "kills": 56,
+        "deaths": 85,
+        "k/d": 0.66,
+        "mega_total": 77,
+        "mega_average": 8.6,
+        "red_total": 91,
+        "red_average": 10.1,
+        "yellow_total": 133,
+        "yellow_average": 14.8,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 27580,
+        "damage_given_average": 3064,
+        "damage_taken": 31020,
+        "damage_taken_average": 3447,
+        "gauntlet_stats": [
+          1,
+          0,
+          6.0,
+          300
+        ],
+        "gauntlet_stats_avg": [
+          0.1,
+          0,
+          0.7,
+          33,
+          5.0
+        ],
+        "machinegun_stats": [
+          0,
+          154,
+          19,
+          95
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          17,
+          2,
+          11,
+          0.12
+        ],
+        "shotgun_stats": [
+          0,
+          140,
+          35,
+          175
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          16,
+          4,
+          19,
+          0.25
+        ],
+        "grenadeLauncher_stats": [
+          1,
+          60,
+          2,
+          200
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.1,
+          7,
+          0,
+          22,
+          0.03
+        ],
+        "rocketLauncher_stats": [
+          20,
+          731,
+          240,
+          11124
+        ],
+        "rocketLauncher_stats_avg": [
+          2.2,
+          81,
+          27,
+          1236,
+          0.33
+        ],
+        "plasmaGun_stats": [
+          3,
+          975,
+          69,
+          1318
+        ],
+        "plasmaGun_stats_avg": [
+          0.3,
+          108,
+          8,
+          146,
+          0.07
+        ],
+        "railgun_stats": [
+          18,
+          236,
+          95,
+          7600
+        ],
+        "railgun_stats_avg": [
+          2.0,
+          26,
+          11,
+          844,
+          0.4
+        ],
+        "lightningGun_stats": [
+          13,
+          4082,
+          1133,
+          6768
+        ],
+        "lightningGun_stats_avg": [
+          1.4,
+          454,
+          126,
+          752,
+          0.28
+        ]
+      },
+      "hektik": {
+        "elo": 904,
+        "wins": 1,
+        "games": 9,
+        "winrate": 0.111,
+        "kills": 77,
+        "deaths": 138,
+        "k/d": 0.56,
+        "mega_total": 61,
+        "mega_average": 6.8,
+        "red_total": 82,
+        "red_average": 9.1,
+        "yellow_total": 57,
+        "yellow_average": 6.3,
+        "green_total": 36,
+        "green_average": 4.0,
+        "damage_given": 34096,
+        "damage_given_average": 3788,
+        "damage_taken": 36375,
+        "damage_taken_average": 4042,
+        "gauntlet_stats": [
+          0,
+          0,
+          1.0,
+          50
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0.1,
+          6,
+          1.0
+        ],
+        "machinegun_stats": [
+          0,
+          320,
+          40,
+          200
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          36,
+          4,
+          22,
+          0.12
+        ],
+        "shotgun_stats": [
+          1,
+          40,
+          21,
+          105
+        ],
+        "shotgun_stats_avg": [
+          0.1,
+          4,
+          2,
+          12,
+          0.53
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          28,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          3,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          41,
+          1209,
+          437,
+          20971
+        ],
+        "rocketLauncher_stats_avg": [
+          4.6,
+          134,
+          49,
+          2330,
+          0.36
+        ],
+        "plasmaGun_stats": [
+          0,
+          202,
+          6,
+          120
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          22,
+          1,
+          13,
+          0.03
+        ],
+        "railgun_stats": [
+          19,
+          270,
+          97,
+          7760
+        ],
+        "railgun_stats_avg": [
+          2.1,
+          30,
+          11,
+          862,
+          0.36
+        ],
+        "lightningGun_stats": [
+          14,
+          3389,
+          817,
+          4890
+        ],
+        "lightningGun_stats_avg": [
+          1.6,
+          377,
+          91,
+          543,
+          0.24
+        ]
+      },
+      "houseofdecay": {
+        "elo": 977,
+        "wins": 1,
+        "games": 3,
+        "winrate": 0.333,
+        "kills": 25,
+        "deaths": 32,
+        "k/d": 0.78,
+        "mega_total": 26,
+        "mega_average": 8.7,
+        "red_total": 0,
+        "red_average": 0.0,
+        "yellow_total": 99,
+        "yellow_average": 33.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 11956,
+        "damage_given_average": 3985,
+        "damage_taken": 12145,
+        "damage_taken_average": 4048,
+        "gauntlet_stats": [
+          0,
+          0,
+          2.0,
+          100
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0.7,
+          33,
+          2.0
+        ],
+        "machinegun_stats": [
+          0,
+          57,
+          12,
+          60
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          19,
+          4,
+          20,
+          0.21
+        ],
+        "shotgun_stats": [
+          2,
+          120,
+          52,
+          260
+        ],
+        "shotgun_stats_avg": [
+          0.7,
+          40,
+          17,
+          87,
+          0.43
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          44,
+          4,
+          321
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          15,
+          1,
+          107,
+          0.09
+        ],
+        "rocketLauncher_stats": [
+          14,
+          408,
+          144,
+          6988
+        ],
+        "rocketLauncher_stats_avg": [
+          4.7,
+          136,
+          48,
+          2329,
+          0.35
+        ],
+        "plasmaGun_stats": [
+          0,
+          769,
+          36,
+          705
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          256,
+          12,
+          235,
+          0.05
+        ],
+        "railgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "railgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "lightningGun_stats": [
+          9,
+          2140,
+          588,
+          3522
+        ],
+        "lightningGun_stats_avg": [
+          3.0,
+          713,
+          196,
+          1174,
+          0.27
+        ]
+      },
+      "lostworld": {
+        "elo": 1131,
+        "wins": 5,
+        "games": 6,
+        "winrate": 0.833,
+        "kills": 49,
+        "deaths": 38,
+        "k/d": 1.29,
+        "mega_total": 44,
+        "mega_average": 7.3,
+        "red_total": 68,
+        "red_average": 11.3,
+        "yellow_total": 83,
+        "yellow_average": 13.8,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 18299,
+        "damage_given_average": 3050,
+        "damage_taken": 15686,
+        "damage_taken_average": 2614,
+        "gauntlet_stats": [
+          0,
+          0,
+          1.0,
+          50
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0.2,
+          8,
+          1.0
+        ],
+        "machinegun_stats": [
+          1,
+          114,
+          12,
+          60
+        ],
+        "machinegun_stats_avg": [
+          0.2,
+          19,
+          2,
+          10,
+          0.11
+        ],
+        "shotgun_stats": [
+          1,
+          200,
+          76,
+          380
+        ],
+        "shotgun_stats_avg": [
+          0.2,
+          33,
+          13,
+          63,
+          0.38
+        ],
+        "grenadeLauncher_stats": [
+          1,
+          38,
+          4,
+          320
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.2,
+          6,
+          1,
+          53,
+          0.11
+        ],
+        "rocketLauncher_stats": [
+          33,
+          745,
+          237,
+          12575
+        ],
+        "rocketLauncher_stats_avg": [
+          5.5,
+          124,
+          40,
+          2096,
+          0.32
+        ],
+        "plasmaGun_stats": [
+          0,
+          25,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          4,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "railgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "lightningGun_stats": [
+          13,
+          2474,
+          825,
+          4914
+        ],
+        "lightningGun_stats_avg": [
+          2.2,
+          412,
+          138,
+          819,
+          0.33
+        ]
+      },
+      "sinister": {
+        "elo": 1058,
+        "wins": 2,
+        "games": 9,
+        "winrate": 0.222,
+        "kills": 65,
+        "deaths": 77,
+        "k/d": 0.84,
+        "mega_total": 93,
+        "mega_average": 10.3,
+        "red_total": 97,
+        "red_average": 10.8,
+        "yellow_total": 126,
+        "yellow_average": 14.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 29397,
+        "damage_given_average": 3266,
+        "damage_taken": 29311,
+        "damage_taken_average": 3257,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          182,
+          24,
+          120
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          20,
+          3,
+          13,
+          0.13
+        ],
+        "shotgun_stats": [
+          0,
+          60,
+          29,
+          145
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          7,
+          3,
+          16,
+          0.48
+        ],
+        "grenadeLauncher_stats": [
+          2,
+          56,
+          12,
+          911
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.2,
+          6,
+          1,
+          101,
+          0.21
+        ],
+        "rocketLauncher_stats": [
+          31,
+          844,
+          308,
+          15557
+        ],
+        "rocketLauncher_stats_avg": [
+          3.4,
+          94,
+          34,
+          1729,
+          0.36
+        ],
+        "plasmaGun_stats": [
+          1,
+          94,
+          9,
+          180
+        ],
+        "plasmaGun_stats_avg": [
+          0.1,
+          10,
+          1,
+          20,
+          0.1
+        ],
+        "railgun_stats": [
+          13,
+          251,
+          83,
+          6640
+        ],
+        "railgun_stats_avg": [
+          1.4,
+          28,
+          9,
+          738,
+          0.33
+        ],
+        "lightningGun_stats": [
+          17,
+          3174,
+          980,
+          5844
+        ],
+        "lightningGun_stats_avg": [
+          1.9,
+          353,
+          109,
+          649,
+          0.31
+        ]
+      },
+      "toxicity": {
+        "elo": 1065,
+        "wins": 4,
+        "games": 9,
+        "winrate": 0.444,
+        "kills": 96,
+        "deaths": 86,
+        "k/d": 1.12,
+        "mega_total": 85,
+        "mega_average": 9.4,
+        "red_total": 67,
+        "red_average": 7.4,
+        "yellow_total": 158,
+        "yellow_average": 17.6,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 35086,
+        "damage_given_average": 3898,
+        "damage_taken": 30784,
+        "damage_taken_average": 3420,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          133,
+          14,
+          70
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          15,
+          2,
+          8,
+          0.11
+        ],
+        "shotgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          3,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          51,
+          1111,
+          361,
+          19452
+        ],
+        "rocketLauncher_stats_avg": [
+          5.7,
+          123,
+          40,
+          2161,
+          0.32
+        ],
+        "plasmaGun_stats": [
+          0,
+          371,
+          30,
+          600
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          41,
+          3,
+          67,
+          0.08
+        ],
+        "railgun_stats": [
+          30,
+          335,
+          126,
+          10080
+        ],
+        "railgun_stats_avg": [
+          3.3,
+          37,
+          14,
+          1120,
+          0.38
+        ],
+        "lightningGun_stats": [
+          15,
+          3092,
+          817,
+          4884
+        ],
+        "lightningGun_stats_avg": [
+          1.7,
+          344,
+          91,
+          543,
+          0.26
+        ]
+      },
+      "delirium": {
+        "elo": 1056,
+        "wins": 1,
+        "games": 1,
+        "winrate": 1.0,
+        "kills": 10,
+        "deaths": 6,
+        "k/d": 1.67,
+        "mega_total": 13,
+        "mega_average": 13.0,
+        "red_total": 12,
+        "red_average": 12.0,
+        "yellow_total": 13,
+        "yellow_average": 13.0,
+        "green_total": 0,
+        "green_average": 0.0,
+        "damage_given": 3954,
+        "damage_given_average": 3954,
+        "damage_taken": 3548,
+        "damage_taken_average": 3548,
+        "gauntlet_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "gauntlet_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "machinegun_stats": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "machinegun_stats_avg": [
+          0.0,
+          6,
+          0,
+          0,
+          0.0
+        ],
+        "shotgun_stats": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "shotgun_stats_avg": [
+          0.0,
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "grenadeLauncher_stats": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "grenadeLauncher_stats_avg": [
+          0.0,
+          2,
+          0,
+          0,
+          0.0
+        ],
+        "rocketLauncher_stats": [
+          6,
+          67,
+          32,
+          1394
+        ],
+        "rocketLauncher_stats_avg": [
+          6.0,
+          67,
+          32,
+          1394,
+          0.48
+        ],
+        "plasmaGun_stats": [
+          0,
+          62,
+          0,
+          0
+        ],
+        "plasmaGun_stats_avg": [
+          0.0,
+          62,
+          0,
+          0,
+          0.0
+        ],
+        "railgun_stats": [
+          1,
+          33,
+          11,
+          880
+        ],
+        "railgun_stats_avg": [
+          1.0,
+          33,
+          11,
+          880,
+          0.33
+        ],
+        "lightningGun_stats": [
+          3,
+          849,
+          280,
+          1680
+        ],
+        "lightningGun_stats_avg": [
+          3.0,
+          849,
+          280,
+          1680,
+          0.33
+        ]
+      }
+    }
+  }
+}
